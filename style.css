@@ -198,6 +198,234 @@ table.ledger th,table.ledger td{border:1px solid #444;padding:.2em .9em}table.le
 table.ledger td.r{text-align:right;font-variant-numeric:tabular-nums}
 @media(max-width:600px){.chap-h{font-size:20px}.admin{font-size:16px}.pager{font-size:13px}.fieldnote{font-size:18px}}
 
+/* ===== 第二部（第5〜8章）の資料 ===== */
+.web{margin:12px 0 30px}
+.hlabel,.trace{font:14px/1.8 var(--gothic)}
+/* 日置の「たどった先」 */
+.trace{margin:14px 0 34px auto;max-width:460px;background:#e9e7df;color:#1f2430;padding:10px 16px 8px;border-left:4px solid #6a7a8c;box-shadow:0 2px 10px rgba(0,0,0,.6)}
+.trace p{margin:0 0 .3em}.trace .th{font-size:11px;letter-spacing:.25em;color:#5a6270;margin-bottom:.4em}
+.trace .tl{display:inline-block;min-width:5.5em;font-weight:bold;color:#3d4a5c}
+.hlabel{margin:10px 0 24px;background:#d9d6ca;border:1px solid #8a8678;color:#222;padding:10px 14px}
+.hlabel p{margin:0}
+/* 管理人より（二）の役場の紙 */
+.admin .notice{margin:1.4em 0;padding:1.2em 1.3em;background:#f2f1ec;color:#1b1b1b;font:15px/1.9 var(--gothic);box-shadow:0 3px 14px rgba(0,0,0,.7);transform:rotate(-.4deg)}
+
+/* 05-1 野帳 */
+.ycover{margin:22px auto 0;max-width:520px;background:#3f6b45;background-image:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.12),transparent 60%);padding:22px 24px 26px;border-radius:4px 10px 10px 4px;box-shadow:0 4px 16px rgba(0,0,0,.7);position:relative}
+.ycover .yband{position:absolute;left:0;top:0;bottom:0;width:16px;background:rgba(0,0,0,.25);border-radius:4px 0 0 4px}
+.ylab{margin-left:10px;background:#f4f1e2;color:#1c2437;padding:10px 14px;font:16px/1.7 var(--hand);border:1px solid #c9c3a5}
+.ylab .rl{display:flex;gap:.8em}.ylab .lb{flex:0 0 4.2em;color:#4a4a3a}.ylab .lv{flex:1;min-width:0}
+.ybook{margin:0 auto 40px;max-width:520px;padding:0 0 0 10px}
+.ypage{background:#f5f3e6;background-image:linear-gradient(rgba(70,130,110,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(70,130,110,.22) 1px,transparent 1px);background-size:12px 12px;
+ color:#22262e;font:17px/24px var(--hand);padding:18px 18px 22px 22px;box-shadow:0 3px 14px rgba(0,0,0,.7);border-top:1px solid #c8c3a8}
+.yent{margin-bottom:16px}
+.yent h4{margin:0 0 2px;font:bold 17px/24px var(--hand);color:#1a2d5a;border-bottom:1px solid rgba(26,45,90,.35);display:inline-block;padding-right:1em}
+.yent p{margin:0;overflow-wrap:anywhere}
+
+/* 05-2 報告書 */
+.rsheet{margin:18px auto 26px;max-width:640px;background:#fbfbf8;color:#111;font:15px/1.9 var(--mincho);padding:22px 26px 26px;box-shadow:0 3px 16px rgba(0,0,0,.7)}
+.rrun{display:flex;justify-content:space-between;font:11px/1.6 var(--gothic);color:#666;border-bottom:1px solid #999;margin-bottom:14px;padding-bottom:3px}
+.rfig{margin:0 0 18px}.rfig .rimg img{display:block;width:100%;border:1px solid #bbb}
+.rfig figcaption{font:13px/1.7 var(--gothic);color:#222;margin-top:6px;text-align:center}
+.rfig .fn{font-weight:bold;margin-right:1em}
+.rsheet h4{margin:0 0 .8em;font:bold 15px/1.7 var(--gothic)}
+.rsheet p{margin:0 0 .6em;text-indent:1em;text-align:justify}
+
+/* 05-5 表計算 */
+.xlwin{width:max-content;background:#fff;color:#000;font:12px/1.4 "Hiragino Sans",var(--gothic);border:1px solid #9a9a9a;margin:0 12px!important}
+.xlbar{display:flex;align-items:center;gap:6px;background:#dedede;padding:5px 10px;border-bottom:1px solid #aaa;font-size:12px;color:#333}
+.xlbar i{width:10px;height:10px;border-radius:50%;background:#bbb;display:inline-block}.xlbar span{margin-left:10px}
+.xlfx{display:flex;gap:12px;padding:3px 8px;border-bottom:1px solid #c6c6c6;color:#555;font-size:12px}.xlfx span:first-child{width:4em;border-right:1px solid #ccc}
+table.xl{border-collapse:collapse}
+table.xl th,table.xl td{border:1px solid #d4d4d4;padding:2px 7px;white-space:nowrap;text-align:left;font-weight:normal;height:21px}
+table.xl thead th{background:#efefef;color:#444;text-align:center}
+table.xl th.rn{background:#efefef;color:#555;text-align:center;min-width:2.4em}
+table.xl tr.hdr td{background:#d9e1f2;font-weight:bold}
+table.xl td.ov{border-right-color:transparent;border-left-color:transparent}
+table.xl tr.hit td{background:#fff2cc}
+table.xl td.dir{font-weight:bold;color:#9c2a00}
+table.xl tr.note td{font-weight:bold}
+.xltabs{display:flex;gap:2px;background:#e6e6e6;padding:0 10px;border-top:1px solid #aaa;font-size:11px}
+.xltabs span{padding:3px 12px;background:#d4d4d4;color:#555}.xltabs span:first-child{background:#fff;color:#000;border-bottom:2px solid #217346}
+
+/* 06-0 掲示板の印刷 */
+.prtwrap{margin:16px 0 34px}
+.prt{position:relative;max-width:620px;margin:0 auto;background:#fdfdfb;padding:14px 18px 20px;color:#222;box-shadow:0 4px 18px rgba(0,0,0,.8);transform:rotate(.5deg)}
+.prt::after{content:"";position:absolute;inset:0;pointer-events:none;filter:url(#grain);background:#000;mix-blend-mode:multiply;opacity:.25}
+.prt-h,.prt-f{display:flex;justify-content:space-between;font:10px/1.4 var(--gothic);color:#555}
+.prt-f{justify-content:flex-end;margin-top:8px}
+.hbbs{margin-top:8px;background:#dcdcdc;padding:10px 12px;font:14px/1.6 "MS PGothic","Hiragino Kaku Gothic ProN",var(--gothic);color:#111}
+.hbbs-t{font:bold 18px/1.4 var(--gothic);color:#333;border-bottom:2px solid #888;padding-bottom:4px;margin-bottom:6px}
+.hbbs-t small{font-size:11px;font-weight:normal;margin-left:1em;color:#555}
+.hp{background:#efefef;border:1px solid #9a9a9a;margin:8px 0;padding:6px 10px}
+.hh{font-size:12px;color:#333;border-bottom:1px solid #b5b5b5;padding-bottom:3px;margin-bottom:4px}
+.hh b{color:#1a4c8a}
+.hh .no{position:relative;display:inline-block}
+.hh .no::after{content:"";position:absolute;left:-7px;top:-5px;right:-8px;bottom:-5px;border:1.6px solid rgba(70,70,75,.75);border-radius:50%;transform:rotate(-8deg);filter:url(#ink)}
+.hb{overflow-wrap:anywhere}
+
+/* 06-1 投書欄（縦書き） */
+.vd.toh{background:#ece4cc;color:#1d1a16;font-family:var(--mincho)}
+.vd.toh::before{background:linear-gradient(90deg,rgba(90,70,30,.15),transparent 8%,transparent 92%,rgba(90,70,30,.18))}
+.toh .col{font:bold 15px/1 var(--gothic);color:#ece4cc;background:#2a2520;text-align:center;padding:.4em 0;letter-spacing:.4em;height:max-content}
+.toh .ttl{font-weight:900;font-family:var(--gothic);letter-spacing:.05em;line-height:1.2}
+.toh .au{font:13px/1.4 var(--gothic);padding-top:3em}
+.redact{background:#111;color:#111;letter-spacing:-.1em}
+
+/* 06-2 ワープロ文集・新書 */
+.wapuro{position:relative;margin:18px auto 20px;max-width:560px;background:#e2e2dc;color:#1a1a1a;padding:26px 30px 16px;font:16px/2 var(--mincho);letter-spacing:.06em;box-shadow:0 3px 14px rgba(0,0,0,.7)}
+.wapuro::after{content:"";position:absolute;inset:0;pointer-events:none;filter:url(#grain);background:#000;mix-blend-mode:multiply;opacity:.45}
+.wapuro h4{margin:0 0 .2em;text-align:center;font:bold 22px/1.6 var(--mincho);letter-spacing:.2em;transform:scaleY(1.25)}
+.wapuro .au{text-align:right;margin:0 0 1em}.wapuro p{margin:0;text-indent:1em}
+.wapuro .sasie{height:150px;margin:14px 20% 6px;border:1px dashed rgba(60,60,60,.35);background:
+ radial-gradient(circle at 50% 46%,transparent 9px,rgba(40,40,40,.7) 10px,transparent 11px),
+ linear-gradient(rgba(40,40,40,.6),rgba(40,40,40,.6)) 50% 46%/2px 20px no-repeat,linear-gradient(rgba(40,40,40,.6),rgba(40,40,40,.6)) 50% 46%/20px 2px no-repeat,
+ linear-gradient(90deg,transparent 30%,rgba(40,40,40,.15) 30% 70%,transparent 70%) 50% 100%/100% 55% no-repeat}
+.wapuro .pg{text-align:center;font-size:12px;text-indent:0;margin-top:8px}
+.vd.shinsho{background:#f3efe4;color:#1a1814;padding-top:46px!important;padding-bottom:40px!important}
+.shinsho .ttl{font-family:var(--gothic);font-size:15px;line-height:1.5}.shinsho .ttl b{font-size:18px;margin-bottom:.3em}
+.shinsho .ttl span{font-size:12px}
+.runh{position:absolute;right:34px;top:14px;font:11px var(--mincho);color:#555;letter-spacing:.1em}
+.nombre{position:absolute;left:34px;bottom:12px;font:11px var(--mincho);color:#555}
+
+/* 06-3 Q&A・2009年のブログ */
+.qa{max-width:640px;margin:0 auto;background:#fff;color:#222;font:14px/1.75 var(--gothic);border:1px solid #c9c9c9}
+.qa-top{background:#f2f2f2;border-bottom:1px solid #ccc;padding:6px 12px;font-weight:bold;color:#444}.qa-top span{float:right;font-weight:normal;font-size:12px;color:#777}
+.qa-q,.qa-a,.qa-s{padding:10px 14px;border-bottom:1px solid #e3e3e3}
+.qa-q{background:#fbfbf3}.qa-s{background:#f7f7f7}
+.qa-l{display:inline-block;font-weight:bold;color:#fff;background:#6f8fa8;padding:0 8px;font-size:12px;margin-right:.6em}
+.qa-q .qa-l{background:#b36b2e}
+.qa-m{display:inline;font-size:12px;color:#888}.qa-b{margin-top:4px;overflow-wrap:anywhere}
+.qa-n{padding:4px 14px;background:#eee;font-size:12px;color:#555}
+.b9{max-width:640px;margin:0 auto;background:#fff;color:#333;font:14px/1.9 var(--gothic);border:1px solid #ddd}
+.b9h{padding:16px 18px;border-bottom:3px double #ccc;font:bold 20px/1.4 var(--gothic);color:#555}.b9h small{display:block;font-size:12px;font-weight:normal;color:#999}
+.b9post{padding:14px 18px}.b9post h4{margin:0 0 .8em;font:bold 16px/1.5 var(--gothic);border-bottom:1px solid #ddd}.b9post h4 span{display:block;font-size:12px;font-weight:normal;color:#999}
+.b9post p{margin:0 0 1em}.b9ph img{display:block;max-width:420px;width:100%;border-radius:10px;margin:0 0 1em}
+.b9f{font-size:11px;color:#999;border-top:1px dotted #ccc;padding-top:4px}
+
+/* 06-4 系統図 */
+.vA{margin:16px auto 8px;max-width:560px;background:#e8e8e8;color:#111;font:14px/1.8 "MS PGothic",var(--gothic);padding:12px 16px;box-shadow:0 2px 12px rgba(0,0,0,.6)}
+.vA-h{font-weight:bold;border-bottom:1px solid #999;margin-bottom:6px}.vA-b p{margin:0}
+strong.u{font-weight:normal;text-decoration:underline;text-decoration-color:#d22;text-decoration-thickness:2px;text-underline-offset:3px}
+.tscroll{overflow-x:auto;margin:14px 0 30px;-webkit-overflow-scrolling:touch}
+.tree{min-width:620px;background:#f6f4ee;color:#1a1a1a;padding:14px 18px 10px;font:13px/1.6 var(--gothic);box-shadow:0 2px 12px rgba(0,0,0,.6)}
+.tree-t{font-weight:bold;margin-bottom:8px}
+.tree-h,.tr-h,.tr-n{display:grid;grid-template-columns:44px 170px 150px 1fr;gap:10px;align-items:center}
+.tr-h{font-size:11px;color:#777;border-bottom:1px solid #bbb;padding-bottom:3px;margin-bottom:6px}
+.tr-n{position:relative;padding:10px 0}
+.tr-n .nd{display:grid;place-items:center;width:30px;height:30px;border:2px solid #333;border-radius:50%;font-weight:bold;background:#fff;position:relative;z-index:1}
+.tr-n::before{content:"";position:absolute;left:15px;top:40px;bottom:-10px;border-left:2px solid #333}
+.tr-n::after{content:"";position:absolute;left:10px;bottom:-6px;border:6px solid transparent;border-top-color:#333;border-bottom:0}
+.tr-n.last::before,.tr-n.last::after{display:none}
+.tr-n .s{font-weight:bold}
+.tr-n .w{text-decoration:underline;text-decoration-color:#d22;text-decoration-thickness:2px;text-underline-offset:3px}
+.tree-k{margin:6px 0 0;font-size:11px;color:#777}
+
+/* 06-5 相談サイト */
+.sd{max-width:640px;margin:0 auto;background:#fff;color:#4a3a40;font:14px/1.85 var(--gothic);border:1px solid #f0c9d6;border-radius:8px;overflow:hidden}
+.sd-top{background:#fbe3ea;padding:8px 14px;font-weight:bold;color:#b3516f}.sd-top span{float:right;font-weight:normal;font-size:12px}
+.sd-q{padding:12px 16px;border-bottom:1px solid #f3d6df}.sd-q h4{margin:0;font:bold 16px/1.6 var(--gothic);color:#7a2e47}
+.sd-m{font-size:12px;color:#a08890;margin-bottom:.6em}.sd-q p{margin:0 0 .4em}
+.sd-n{background:#fdf1f4;padding:3px 16px;font-size:12px;color:#b3516f}
+.sd-r{margin:10px 14px;padding:8px 12px;background:#fff8fa;border:1px solid #f3d6df;border-radius:6px}
+.sd-r.own{background:#fdeef3}
+.sd-rh{font-size:12px;color:#a08890}.sd-rh b{color:#7a2e47}.sd-r p{margin:.2em 0 0}
+
+/* 06-6 三件 */
+.vd.kyodo{background:#e7e2d3;color:#1d1b17}
+.kyodo .mast{height:max-content}.kyodo .black{display:block;width:16px;height:150px;background:#111;margin:0 auto}
+.kyodo .ttl{font-weight:900;letter-spacing:.1em;line-height:1.2}
+.hp3{max-width:640px;margin:0 auto;background:#000;color:#9f6;font:14px/1.8 "Osaka",var(--gothic);padding:14px 18px;border:3px ridge #4a4}
+.hp3-h{font:bold 22px/1.4 var(--mincho);color:#ff6;text-align:center}
+.hp3-c{text-align:center;font-size:12px}.hp3-c span{font-family:var(--mono);background:#222;color:#f44;padding:0 4px;letter-spacing:.1em}
+.hp3-u{font-size:12px;border:1px solid #393;padding:4px 8px;margin-top:8px}
+.hp3 hr{border:0;border-top:1px dashed #4a4}
+.hp3 h4{margin:.4em 0;color:#ff6;font-size:16px}.hp3 h4 span{font-size:12px;color:#9f6;font-weight:normal;margin-left:1em}
+.hp3 p{margin:0 0 .8em}.hp3-f{text-align:center;font-size:12px;color:#6c6}
+.sns{max-width:520px;margin:0 auto;background:#fff;color:#111;font:15px/1.7 var(--gothic);border:1px solid #ddd;border-radius:12px;padding:14px 16px}
+.sns-h{display:flex;gap:10px;align-items:center}.sns-h b{display:block}.sns-h div span{font-size:12px;color:#777}
+.sns .ic{width:44px;height:44px;border-radius:50%;flex:none;background:linear-gradient(180deg,#9bb4c9,#cfd9e0 60%,#8a8a7f 60%);position:relative;overflow:hidden}
+.sns .ic::before{content:"";position:absolute;left:19px;top:8px;width:7px;height:30px;background:#6b5b4e}
+.sns .ic::after{content:"";position:absolute;left:15px;top:0;width:14px;height:12px;border-radius:50%;background:rgba(240,240,240,.85)}
+.sns-b{margin:10px 0}.sns-f{font-size:12px;color:#777;border-top:1px solid #eee;padding-top:6px}
+
+/* 07-1 ガリ版の会報 */
+.gwrap{background:#2a2622}
+.gpage{position:relative;margin:0 auto}
+.vd.gari{background:#d4c294;color:#1a2038;font-family:var(--gothic);padding:44px 50px 70px;box-shadow:0 8px 30px rgba(0,0,0,.7)}
+.vd.gari::before{background:linear-gradient(90deg,rgba(40,40,70,.28),rgba(40,40,70,0) 3.5%,rgba(0,0,0,0) 96%,rgba(40,40,70,.2)),
+ radial-gradient(ellipse at 18% 12%,rgba(255,238,180,.5),transparent 55%),radial-gradient(ellipse at 90% 90%,rgba(120,75,25,.4),transparent 50%)}
+.vd.gari::after{opacity:.85}
+.gari .in{filter:url(#gari)}
+.gari .band{border-bottom-color:rgba(26,32,56,.4)}
+.gari .ln{font-weight:500}
+.gari .mag{border:2.5px solid #1a2038;padding:.45em 0;text-align:center;font-weight:700;font-size:20px;letter-spacing:.12em;line-height:1.15;height:max-content}
+.gari .iss{font-size:13px;line-height:1.2;padding-top:3.6em}
+.gari .ttl{font-size:24px;font-weight:700;line-height:1.35;letter-spacing:.05em;padding-top:.3em}
+.gari .au{font-size:18px;padding-top:2.2em;letter-spacing:.2em}
+.gari .sub{font-size:18px;font-weight:700;padding-top:1em}
+.gari .tw{display:block;padding-top:.8em}
+.gari table.vt{writing-mode:vertical-rl;border-collapse:collapse;font-size:14px;font-weight:500}
+.gari table.vt th,.gari table.vt td{border:1.6px solid #1a2038;padding:.3em .35em;text-align:center;font-weight:500;line-height:1.1;white-space:nowrap}
+.gari.maru{font-family:"Hiragino Maru Gothic ProN","Hiragino Maru Gothic Pro",var(--gothic)}
+.gari.maru .ln{font-weight:400}
+.gari .roller{position:absolute;top:0;bottom:0;left:0;width:34px;pointer-events:none;background:repeating-linear-gradient(180deg,rgba(25,25,55,.22) 0 40px,rgba(25,25,55,.06) 40px 70px,rgba(25,25,55,.28) 70px 78px,transparent 78px 130px);-webkit-mask:linear-gradient(90deg,#000,transparent);mask:linear-gradient(90deg,#000,transparent)}
+.gari .staple{position:absolute;right:6px;top:96px;width:26px;height:6px;background:linear-gradient(90deg,#6b3a1b,#a45a25,#6b3a1b);border-radius:1px;z-index:4;box-shadow:0 0 10px 4px rgba(140,70,20,.4)}
+.gari .staple.b{top:160px;opacity:.9}
+.gari .pen{position:absolute;left:40px;bottom:30px;z-index:5;writing-mode:vertical-rl;transform:rotate(-5deg);transform-origin:left bottom;font:21px/1.2 var(--hand);color:#55555c;opacity:.9;filter:blur(.3px);letter-spacing:.12em}
+.gari.cutp{clip-path:polygon(2.5% 0,100% 0,100% 100%,0 100%,1.4% 72%,2.2% 40%,1.2% 18%)}
+.gpage .stubs{position:absolute;left:0;top:10px;bottom:10px;width:70px}
+.gpage .stubs i{position:absolute;top:0;bottom:0;width:6px;background:#cdbb8a;box-shadow:1px 0 2px rgba(0,0,0,.5)}
+.gpage .stubs i:nth-child(1){left:58px}.gpage .stubs i:nth-child(2){left:50px;top:4px}.gpage .stubs i:nth-child(3){left:43px;top:2px}.gpage .stubs i:nth-child(4){left:36px;top:6px}
+/* 07-2 手描きの対照表 */
+.gridp{position:relative;width:max-content;margin:0 auto;padding:22px 30px 18px;background-color:#f4f2ea;background-image:linear-gradient(rgba(90,120,150,.25) 1px,transparent 1px),linear-gradient(90deg,rgba(90,120,150,.25) 1px,transparent 1px);background-size:18px 18px;color:#1b2440;font-family:var(--hand);box-shadow:0 3px 14px rgba(0,0,0,.7);transform:rotate(-.6deg)}
+table.hand{border-collapse:collapse;font-size:17px;filter:url(#ink)}
+table.hand th,table.hand td{border:1.4px solid #24305a;padding:3px 14px;text-align:center;font-weight:normal}
+table.hand th{border-bottom-width:2.4px}
+.gridp .mnote{margin:12px 0 0;text-align:right;font-size:15px;transform:rotate(-2deg);white-space:nowrap}
+
+/* 08-1 部誌『磁針』 */
+.jbook{margin:16px auto 30px;max-width:600px}
+.jpage{position:relative;background:#f1f0ea;color:#161616;margin:0 0 18px;padding:26px 28px 18px;font:15px/1.95 var(--mincho);box-shadow:0 3px 14px rgba(0,0,0,.7)}
+.jpage::after{content:"";position:absolute;inset:0;pointer-events:none;filter:url(#grain);background:#000;mix-blend-mode:multiply;opacity:.35}
+.jpage h4{margin:0 0 .8em;font:bold 18px/1.6 var(--mincho);letter-spacing:.1em;border-bottom:1px solid #444}
+.jpage h5{margin:.9em 0 .1em;font:bold 15px/1.7 var(--mincho)}
+.jpage p{margin:0 0 .5em}
+.jpage .by{text-align:right}
+.jpage .pg{text-align:center;font-size:12px;margin:12px 0 0}
+.jpage.cover{display:flex;flex-direction:column;align-items:center;padding:46px 20px 34px;background:#e9e5d4}
+.jt{font:64px/1 var(--hand);letter-spacing:.2em;color:#14223f;transform:rotate(-2deg)}.jt span{font-size:40px;margin-left:.2em}
+.jneedle{width:110px;margin:26px 0 20px}.jneedle circle{fill:none;stroke:#14223f;stroke-width:2}.jneedle path{fill:#14223f;opacity:.8}.jneedle path.n{fill:#a52a2a}
+.js{font:14px var(--hand);color:#14223f;letter-spacing:.15em}
+.toc{display:flex;gap:6px;align-items:baseline;margin:0 0 .3em}.toc .dots{flex:1;overflow:hidden;white-space:nowrap;color:#555;letter-spacing:.3em}
+.toc span:first-child{flex:0 1 auto}
+table.jt2{border-collapse:collapse;font:13px/1.6 var(--mincho);margin:4px 0;min-width:100%}
+table.jt2 th,table.jt2 td{border:1px solid #333;padding:2px 7px;white-space:nowrap;font-weight:normal}
+table.jt2 th{background:rgba(0,0,0,.06)}
+.handn{font:17px/1.6 var(--hand);color:#1f2c55;margin-top:.6em!important;transform:rotate(-1deg)}
+.ess{margin:0 0 1.6em}
+.ess .et{font-weight:bold;font-size:16px;margin:0}.ess .ea{text-align:right;margin:0 0 .4em}
+.ess p{text-indent:1em}.ess .et,.ess .ea{text-indent:0}
+.ess.hw{font:17px/30px var(--hand);color:#1d2340;background-image:repeating-linear-gradient(transparent 0 29px,rgba(80,100,140,.35) 29px 30px);padding:0 4px}
+.ess.hw .et{font-size:19px}
+
+/* 08-2 記録紙 */
+.recpaper{width:max-content;margin:0 auto;padding:0 12px}
+.recsvg{display:block;width:680px;max-width:none;box-shadow:0 3px 14px rgba(0,0,0,.7)}
+
+@media(max-width:600px){
+ .rsheet{padding:16px 16px 18px;font-size:14px}
+ .wapuro{padding:20px 18px 14px;font-size:15px}
+ .jpage{padding:20px 16px 14px;font-size:14px}
+ .ypage{font-size:16px}
+}
+table.xl td{white-space:normal;max-width:10.5em;vertical-align:top}
+table.xl td.ov{white-space:nowrap;max-width:none}
+
+/* 07-1 日置の注（〔　〕） */
+.hnote{margin:.4em 0 1.6em;padding:.5em .8em;border-left:3px solid #8a8378;background:#f4f1ea;color:#4a463f;font-size:.88em;line-height:1.7}
+.hnote p{margin:.2em 0}
+
 * { box-sizing: border-box; }
 
 :root {
